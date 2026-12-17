@@ -24,7 +24,7 @@
 | [**`hybrid-rag-pgvector-fastapi`**](https://github.com/ksaroosh/hybrid-rag-pgvector-fastapi) | FastAPI · PostgreSQL · `pgvector` · RRF | Hybrid RAG engine combining intent/filter routing, PostgreSQL `tsvector` + `pgvector` HNSW search, Reciprocal Rank Fusion (RRF), citation-enforced generation, Chat UI, and Recall@K/MRR evals. |
 | [**`multimodal-doc-extractor`**](https://github.com/ksaroosh/multimodal-doc-extractor) | FastAPI · Gemini Multimodal · Pydantic · HITL | Schema-enforced multimodal invoice extraction paired with fuzzy SKU catalog matching and a Human-in-the-Loop draft approval UI. |
 | [**`book-ai-workflow-fastapi`**](https://github.com/ksaroosh/book-ai-workflow-fastapi) | FastAPI · Supabase · Groq/OpenAI SDK · Docker | Human-in-the-loop LLM workflow with versioned outline/chapter regeneration, summary context chaining, audit logging, and `.txt`/`.docx` compilation. |
-| [**`histovault-transunet`**](https://github.com/ksaroosh/histovault-transunet) | TensorFlow · TransUNet · MIL · 5-Fold CV | Deep learning pipelines for histopathology segmentation, structural enhancement, and weakly-supervised cancer classification. |
+| [**`histovault-transunet`**](https://github.com/ksaroosh/histovault-transunet) | TensorFlow · TransUNet · MIL · 5-Fold CV | Multi-resolution (`4×/10×/40×`) TransUNet & MIL histopathology pipelines (`>0.99` 5-fold CV ROC-AUC across 4 cancers), including abstracts from 2 HistoVault research studies. |
 | [**`multiomics-graph-transformer`**](https://github.com/ksaroosh/multiomics-graph-transformer) | PyTorch Geometric · Graph Transformers · UCSC Xena | Graph Neural Network and Graph Transformer workflows for multi-omics data integration and node classification. |
 
 ---
